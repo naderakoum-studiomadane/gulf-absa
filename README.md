@@ -56,4 +56,4 @@ A more intricate version of this model was tested but compromised for efficiency
 
 Built by Nader Akoum. Informed by professional experience in community mobilization and stakeholder engagement, including that of model's premise (i.e. with development authorities across multiple governorates in Saudi Arabia).
 
-Open to conversations about applying this in real consulting or government contexts — and happy to share the more intricate version of the model (with expanded aspect categories and finer-grained classification) on request. Reach me on LinkedIn.
+Open to conversations about applying this in real consulting or government contexts, and happy to share the more intricate version of the model (with expanded aspect categories and finer-grained classification) on request. Reach me on [www.linkedin/in/naderakoum](https://www.linkedin.com/in/naderakoum/)
