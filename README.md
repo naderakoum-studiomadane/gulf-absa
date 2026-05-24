@@ -1,4 +1,4 @@
-# Gulf ABSA — Decoding Public Discourse on National Transformation
+# Gulf ABSA: Decoding Public Discourse on National Transformation
 
 An Aspect-Based Sentiment Analysis model for Arabic and English public discourse around Gulf transformation initiatives (i.e. NEOM, Vision 2030, and UAE development).
 
